@@ -5,6 +5,10 @@
 Version:
 version 1.0 Alpha
 
+Author:
+Name: Megh Bhut 
+Email: <meghbhut90@gmail.com>
+
 Description:
 ------------
 This file implements a chat client that connects to the 
